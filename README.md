@@ -8,14 +8,13 @@
 <img src="assets/editorial/about.svg" width="100%" alt="Full-stack web developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
 
 <img src="assets/editorial/title-experience-profile.svg" width="100%" alt="Education and experience.">
-<img src="assets/editorial/education-and-experience.svg" width="100%" alt="BS Computer Science, University of Southern Punjab, and CTO at Counslo. Earlier experience includes e-commerce and data management and study-abroad research.">
+<img src="assets/editorial/education-and-experience.svg" width="100%" alt="BS Computer Science, University of Southern Punjab, Earlier experience includes e-commerce and data management and study-abroad research.">
 
 <details>
 <summary><b>Full experience and education</b></summary>
 
 | Role | Organization | Dates |
 | --- | --- | --- |
-| Chief Technology Officer | Counslo Educating Generations · Part-time | Oct 2026 – Present |
 | International Career &amp; Application Support Consultant | Counslo Educating Generations · Part-time | Oct 2026 – Present |
 | Freelance Web &amp; AI Automation Developer | Self-employed | Feb 2026 – Present |
 | Research &amp; Development Intern | Counslo Educating Generations | Aug – Oct 2025 |
@@ -169,5 +168,6 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 </p>
 
 <img src="assets/editorial/profile-footer.svg" width="100%" alt="Hammad Hussain. Open to AI automation projects and collaboration.">
+
 
 
