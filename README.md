@@ -1,3 +1,7 @@
+﻿[![Official Portfolio](https://img.shields.io/badge/Official_Portfolio-hammadfidasial.github.io-0066CC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hammadfidasial.github.io/)
+
+> **Official Website & Portfolio:** [https://hammadfidasial.github.io/](https://hammadfidasial.github.io/) — **Hammad Hussain** (*Mahar Hammad Hussain Sial* / *Hammad Fida Sial*) | AI Automation Expert & Full-Stack Developer based in Multan, Pakistan.
+
 <img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI Automation and Full-Stack Developer based in Multan, Pakistan. I build AI agents that run your business workflows.">
 
 <img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
@@ -165,3 +169,4 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 </p>
 
 <img src="assets/editorial/profile-footer.svg" width="100%" alt="Hammad Hussain. Open to AI automation projects and collaboration.">
+
