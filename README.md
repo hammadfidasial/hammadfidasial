@@ -32,6 +32,11 @@
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
+**Project case studies**
+- [KPS School Portal](https://hammadfidasial.github.io/projects/kps-school-portal/) explains how teachers submit marks, the principal approves results, and parents view published results.
+- [WhatsApp Personal Assistant](https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/) explains the n8n workflow for Gmail, Contacts, and Calendar.
+- [Zero-Cost Job Automation](https://hammadfidasial.github.io/projects/zero-cost-job-automation/) explains the drafts-only Gmail and portal application workflow.
+
 <a href="https://maharhammadhussainsial.vercel.app/">
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Hammad Hussain’s live portfolio homepage. Technology is not the destination. It’s where possibilities begin.">
 </a>
@@ -62,8 +67,8 @@
 
 ### Client portfolio websites
 
-<a href="https://dr-anshakhadim.space-z.ai/">
-  <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Live professional portfolio for a physiotherapist, covering clinical practice, education and research.">
+<a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
+  <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Professional portfolio for a physiotherapist, covering clinical practice, education and research.">
 </a>
 
 <img src="assets/editorial/project-haseeb-arshad-portfolio.svg" width="100%" alt="Dr. Haseeb Arshad Portfolio. A professional website for a medical profile. In development.">
