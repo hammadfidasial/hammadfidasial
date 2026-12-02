@@ -1,8 +1,8 @@
-﻿[![Official Portfolio](https://img.shields.io/badge/Official_Portfolio-hammadfidasial.github.io-0066CC?style=for-the-badge&logo=google-chrome&logoColor=white)](https://hammadfidasial.github.io/)
+﻿<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI Automation and Full-Stack Developer based in Multan, Pakistan. I build AI agents that run your business workflows.">
 
-> **Official Website & Portfolio:** [https://hammadfidasial.github.io/](https://hammadfidasial.github.io/) — **Hammad Hussain** (*Mahar Hammad Hussain Sial* / *Hammad Fida Sial*) | Self-Employed Freelance AI Automation Expert, Full-Stack & Portfolio Web Developer, and Part-Time International Career Consultant based in Multan, Pakistan.
-
-<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI Automation and Full-Stack Developer based in Multan, Pakistan. I build AI agents that run your business workflows.">
+<a href="https://hammadfidasial.github.io/">
+  <img src="assets/editorial/profile-official-site.svg" width="100%" alt="Official portfolio of Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Sial. Open hammadfidasial.github.io.">
+</a>
 
 <img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
 <img src="assets/editorial/about.svg" width="100%" alt="Full-stack web developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
@@ -12,6 +12,8 @@
 
 <details>
 <summary><b>Full experience and education</b></summary>
+
+I’m Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Sial. I’m an independent AI automation and full-stack web developer based in Multan, Pakistan. I also work part-time in international career and application support.
 
 | Role | Organization | Dates |
 | --- | --- | --- |
@@ -32,13 +34,12 @@
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
-**Project case studies**
-- [KPS School Portal](https://hammadfidasial.github.io/projects/kps-school-portal/) explains how teachers submit marks, the principal approves results, and parents view published results.
-- [WhatsApp Personal Assistant](https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/) explains the n8n workflow for Gmail, Contacts, and Calendar.
-- [Zero-Cost Job Automation](https://hammadfidasial.github.io/projects/zero-cost-job-automation/) explains the drafts-only Gmail and portal application workflow.
+<a href="https://hammadfidasial.github.io/">
+  <img src="assets/portfolio-homepage.webp" width="100%" alt="Hammad Hussain Portfolio. Actual preview of hammadfidasial.github.io with AI automation, full-stack web development, project case studies, and credentials.">
+</a>
 
-<a href="https://maharhammadhussainsial.vercel.app/">
-  <img src="assets/portfolio-homepage.webp" width="100%" alt="Hammad Hussain’s live portfolio homepage. Technology is not the destination. It’s where possibilities begin.">
+<a href="https://github.com/hammadfidasial/seo-content-writing-playbook">
+  <img src="assets/editorial/project-seo-content-writing-playbook.svg" width="100%" alt="SEO Content Writing Playbook. MIT-licensed agent skill for keyword research, content briefs, on-page audits, and publishing. Open the GitHub repository and usage guide.">
 </a>
 
 <a href="https://kps-school-portal.vercel.app/login">
@@ -53,19 +54,28 @@
   <img src="assets/editorial/project-counslo-live.svg" width="100%" alt="Counslo Admissions Platform. Organizes study-abroad applications and consultancy workflows. Admissions, Applications, Workflows.">
 </a>
 
-<a href="https://maharhammadhussainsial.vercel.app/#agentic-ai-project-manager">
+<a href="https://hammadfidasial.github.io/#agentic-ai-project-manager">
   <img src="assets/editorial/project-manager-profile.svg" width="100%" alt="Agentic AI Project Manager. Suggests who should take on a task and when it could be due. AI agents, Task planning, FYP.">
 </a>
 
-<a href="https://maharhammadhussainsial.vercel.app/#whatsapp-personal-assistant">
+<a href="https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/">
   <img src="assets/editorial/project-whatsapp-profile.svg" width="100%" alt="WhatsApp Personal Assistant. Handles email, contacts and calendar requests from chat. WhatsApp, Meta API, n8n, Google Workspace.">
 </a>
 
 <a href="https://github.com/hammadfidasial/zero-cost-job-automation">
-  <img src="https://github.com/hammadfidasial/hammadfidasial/raw/147ea95cd5b058e053407db30cd28506aad10097/assets/editorial/project-zero-cost-job-automation.svg" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
+  <img src="assets/editorial/project-zero-cost-job-automation.svg" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
 </a>
 
-### Client portfolio websites
+<details>
+<summary><b>Project case studies</b></summary>
+
+- [KPS School Portal](https://hammadfidasial.github.io/projects/kps-school-portal/) explains how teachers submit marks, the principal approves results, and parents view published results.
+- [WhatsApp Personal Assistant](https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/) explains the n8n workflow for Gmail, Contacts, and Calendar.
+- [Zero-Cost Job Automation](https://hammadfidasial.github.io/projects/zero-cost-job-automation/) explains the drafts-only Gmail and portal application workflow.
+
+</details>
+
+<img src="assets/editorial/title-client-portfolios.svg" width="100%" alt="Client portfolios. Professional websites for healthcare and engineering.">
 
 <a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
   <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Professional portfolio for a physiotherapist, covering clinical practice, education and research.">
@@ -80,16 +90,16 @@
 <details>
 <summary><b>Other projects</b></summary>
 
-<a href="https://maharhammadhussainsial.vercel.app/#instagram-sales-support">
-  <img src="assets/editorial/project-instagram-sales-support-card.svg" width="100%" alt="10. Instagram Sales &amp; Support. An AI assistant for Instagram sales and customer support. Handles voice messages, orders and payment receipts.">
+<a href="https://hammadfidasial.github.io/#instagram-sales-support">
+  <img src="assets/editorial/project-instagram-sales-support-card.svg" width="100%" alt="Instagram Sales &amp; Support. An AI assistant for Instagram sales and customer support. Handles voice messages, orders and payment receipts.">
 </a>
 
 <a href="https://lms.khatoonepakistan.workers.dev/">
-  <img src="assets/editorial/project-kps-school-website-card.svg" width="100%" alt="11. Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
+  <img src="assets/editorial/project-kps-school-website-card.svg" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
 </a>
 
 <a href="https://ai.hammadfidasial.workers.dev/">
-  <img src="assets/editorial/project-ai-automation-portfolio-card.svg" width="100%" alt="12. AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
+  <img src="assets/editorial/project-ai-automation-portfolio-card.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
 
 </details>
@@ -158,7 +168,7 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 | Cisco Certified Network Associate (CCNA) | Corvit Systems, Islamabad | 2021 |
 | Microsoft Certified Systems Engineer (MCSE) | Corvit Systems, Islamabad | 2021 |
 
-[Browse the 21 credentials and courses on my portfolio](https://maharhammadhussainsial.vercel.app/#certifications).
+[Browse the 21 credentials and courses on my portfolio](https://hammadfidasial.github.io/#certifications).
 
 </details>
 
@@ -173,6 +183,3 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 </p>
 
 <img src="assets/editorial/profile-footer.svg" width="100%" alt="Hammad Hussain. Open to AI automation projects and collaboration.">
-
-
-

@@ -38,7 +38,7 @@
     <rect x="650" width="550" height="365" fill="url(#grid)"/>
     
     <g class="enter" style="--delay:0.07s">
-<text x="50" y="49" class="mono" font-size="14" fill="#6BD8AF" letter-spacing="1.9">03  ·  ADMISSIONS  ·  CONSULTANCY</text>
+<text x="50" y="49" class="mono" font-size="14" fill="#6BD8AF" letter-spacing="1.9">ADMISSIONS  ·  CONSULTANCY</text>
     <text x="47" y="115" class="serif" font-size="49" fill="#F0FCF6">Counslo Admissions Platform</text>
     <text x="51" y="156" class="sans" font-size="20" fill="#ABC6BF">Organizes study-abroad applications and consultancy workflows.</text>
     <text x="52" y="190" class="mono" font-size="15" fill="#A5EFCD">Keeps student applications and admissions work in one place.</text>
