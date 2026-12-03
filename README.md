@@ -34,23 +34,32 @@ I’m Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Si
 
 ## Free, open-source AI skills
 
-| Skill | What you can do with it |
-| --- | --- |
-| [SEO Content Writing Playbook](https://github.com/hammadfidasial/seo-content-writing-playbook#readme) | Turn a search query into a content brief, draft, or on-page audit. |
-| [Claude Web Design Stack](https://github.com/hammadfidasial/claude-web-design-stack-skill#readme) | Build a site with Claude Code and check desktop and mobile layouts with Playwright. |
-| [Desktop App Builder](https://github.com/hammadfidasial/desktop-app-builder-skill#readme) | Build, test, and package an Electron app for Windows, macOS, or Linux. |
-| [Zero-Cost Job Automation Skill](https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme) | Set up a Google Sheets job tracker and prepare Gmail drafts and portal application kits for review. |
+<img src="assets/editorial/title-open-source-skills.svg" width="100%" alt="Open-source AI skills and install guides">
 
-[Browse the skill collection on my portfolio](https://hammadfidasial.github.io/#open-source-skills)
+<a href="https://github.com/hammadfidasial/seo-content-writing-playbook#readme">
+  <img src="assets/editorial/project-seo-content-writing-playbook.svg" width="100%" alt="SEO Content Writing Playbook. Open repository and installation guide.">
+</a>
+
+<a href="https://github.com/hammadfidasial/claude-web-design-stack-skill#readme">
+  <img src="assets/editorial/project-claude-web-design-stack-skill.svg" width="100%" alt="Claude Web Design Stack. Open repository and installation guide.">
+</a>
+
+<a href="https://github.com/hammadfidasial/desktop-app-builder-skill#readme">
+  <img src="assets/editorial/project-desktop-app-builder-skill.svg" width="100%" alt="Desktop App Builder. Open repository and installation guide.">
+</a>
+
+<a href="https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme">
+  <img src="assets/editorial/project-zero-cost-job-automation-skill.svg" width="100%" alt="Zero-Cost Job Automation Skill. Open repository and installation guide.">
+</a>
+
+<a href="https://hammadfidasial.github.io/#open-source-skills">
+  <img src="assets/editorial/profile-official-site.svg" width="100%" alt="Browse the full skill collection on Hammad Hussain's portfolio">
+</a>
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
 <a href="https://hammadfidasial.github.io/">
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Hammad Hussain Portfolio. Actual preview of hammadfidasial.github.io with AI automation, full-stack web development, project case studies, and credentials.">
-</a>
-
-<a href="https://github.com/hammadfidasial/seo-content-writing-playbook">
-  <img src="assets/editorial/project-seo-content-writing-playbook.svg" width="100%" alt="SEO Content Writing Playbook. MIT-licensed agent skill for keyword research, content briefs, on-page audits, and publishing. Open the GitHub repository and usage guide.">
 </a>
 
 <a href="https://kps-school-portal.vercel.app/login">
