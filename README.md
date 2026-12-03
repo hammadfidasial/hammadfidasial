@@ -11,25 +11,21 @@
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
 <a href="https://kps-school-portal.vercel.app/login">
-  <img src="assets/editorial/project-kps-live.svg" width="100%" alt="KPS School Portal. Attendance, exam results and parent access in one portal. Next.js, TypeScript, Supabase, Vercel.">
-  <img src="https://hammadfidasial.github.io/assets/projects/kps-portal.webp" width="100%" alt="Original KPS School Portal sign-in screen">
+  <img src="assets/editorial/project-kps-live.svg?v=preview" width="100%" alt="KPS School Portal. Attendance, exam results and parent access in one portal. Next.js, TypeScript, Supabase, Vercel.">
 </a>
 
 [How the KPS results approval workflow works](https://hammadfidasial.github.io/projects/kps-school-portal/)
 
 <a href="https://superior-portal-management.vercel.app/">
-  <img src="assets/editorial/project-superior-profile.svg" width="100%" alt="Open the Superior College Portal. Campus portal for students, faculty and administration.">
-  <img src="https://hammadfidasial.github.io/assets/projects/superior-college-portal.webp" width="100%" alt="Original Superior College Portal homepage">
+  <img src="assets/editorial/project-superior-profile.svg?v=preview" width="100%" alt="Open the Superior College Portal. Campus portal for students, faculty and administration.">
 </a>
 
 <a href="https://counslo-website.vercel.app/">
-  <img src="assets/editorial/project-counslo-live.svg" width="100%" alt="Counslo Admissions Platform. Organizes study-abroad applications and consultancy workflows. Admissions, Applications, Workflows.">
-  <img src="https://hammadfidasial.github.io/assets/projects/counslo-admissions.webp" width="100%" alt="Original Counslo admissions homepage">
+  <img src="assets/editorial/project-counslo-live.svg?v=preview" width="100%" alt="Counslo Admissions Platform. Organizes study-abroad applications and consultancy workflows. Admissions, Applications, Workflows.">
 </a>
 
 <a href="https://hammadfidasial.github.io/#agentic-ai-project-manager">
-  <img src="assets/editorial/project-manager-profile.svg" width="100%" alt="Agentic AI Project Manager. Suggests who should take on a task and when it could be due. AI agents, Task planning, FYP.">
-  <img src="https://hammadfidasial.github.io/assets/projects/agentic-ai-project-manager-logo.webp" width="116" alt="Original Agentic AI Project Manager app logo">
+  <img src="assets/editorial/project-manager-profile.svg?v=preview" width="100%" alt="Agentic AI Project Manager. Suggests who should take on a task and when it could be due. AI agents, Task planning, FYP.">
 </a>
 
 <a href="https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/">
@@ -37,8 +33,7 @@
 </a>
 
 <a href="https://github.com/hammadfidasial/zero-cost-job-automation">
-  <img src="assets/editorial/project-zero-cost-job-automation.svg" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
-  <img src="https://hammadfidasial.github.io/assets/projects/zero-cost-job-automation.webp" width="100%" alt="Original Zero-Cost Job Automation workflow preview">
+  <img src="assets/editorial/project-zero-cost-job-automation.svg?v=preview" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
 </a>
 
 [How the drafts-only job application workflow works](https://hammadfidasial.github.io/projects/zero-cost-job-automation/)
@@ -63,13 +58,11 @@
 </a>
 
 <a href="https://lms.khatoonepakistan.workers.dev/">
-  <img src="assets/editorial/project-kps-school-website-card.svg" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
-  <img src="https://hammadfidasial.github.io/assets/projects/khatoon-e-pakistan-school-website.webp" width="100%" alt="Original Khatoon-e-Pakistan school homepage">
+  <img src="assets/editorial/project-kps-school-website-card.svg?v=preview" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
 </a>
 
 <a href="https://ai.hammadfidasial.workers.dev/">
-  <img src="assets/editorial/project-ai-automation-portfolio-card.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
-  <img src="https://hammadfidasial.github.io/assets/projects/ai-automation-portfolio.webp" width="100%" alt="Original AI Automation Portfolio homepage">
+  <img src="assets/editorial/project-ai-automation-portfolio-card.svg?v=preview" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
 
 </details>
@@ -79,19 +72,19 @@
 <img src="assets/editorial/title-open-source-skills.svg" width="100%" alt="Free, open-source AI skills and install guides">
 
 <a href="https://github.com/hammadfidasial/seo-content-writing-playbook#readme">
-  <img src="assets/editorial/project-seo-content-writing-playbook.svg" width="100%" alt="SEO Content Writing Playbook. Open repository and installation guide.">
+  <img src="assets/editorial/project-seo-content-writing-playbook.svg?v=preview" width="100%" alt="SEO Content Writing Playbook. Open repository and installation guide.">
 </a>
 
 <a href="https://github.com/hammadfidasial/claude-web-design-stack-skill#readme">
-  <img src="assets/editorial/project-claude-web-design-stack-skill.svg" width="100%" alt="Claude Web Design Stack. Open repository and installation guide.">
+  <img src="assets/editorial/project-claude-web-design-stack-skill.svg?v=preview" width="100%" alt="Claude Web Design Stack. Open repository and installation guide.">
 </a>
 
 <a href="https://github.com/hammadfidasial/desktop-app-builder-skill#readme">
-  <img src="assets/editorial/project-desktop-app-builder-skill.svg" width="100%" alt="Desktop App Builder. Open repository and installation guide.">
+  <img src="assets/editorial/project-desktop-app-builder-skill.svg?v=preview" width="100%" alt="Desktop App Builder. Open repository and installation guide.">
 </a>
 
 <a href="https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme">
-  <img src="assets/editorial/project-zero-cost-job-automation-skill.svg" width="100%" alt="Zero-Cost Job Automation Skill. Open repository and installation guide.">
+  <img src="assets/editorial/project-zero-cost-job-automation-skill.svg?v=preview" width="100%" alt="Zero-Cost Job Automation Skill. Open repository and installation guide.">
 </a>
 
 [Browse all skills on the portfolio](https://hammadfidasial.github.io/#open-source-skills)
