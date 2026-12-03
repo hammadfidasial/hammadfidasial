@@ -2,6 +2,7 @@
 
 <a href="https://hammadfidasial.github.io/">
   <img src="assets/editorial/profile-official-site.svg" width="100%" alt="Official portfolio of Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Sial. Open hammadfidasial.github.io.">
+  <img src="assets/portfolio-homepage.webp" width="100%" alt="Actual homepage of Hammad Hussain’s developer portfolio">
 </a>
 
 <img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
@@ -11,20 +12,24 @@
 
 <a href="https://kps-school-portal.vercel.app/login">
   <img src="assets/editorial/project-kps-live.svg" width="100%" alt="KPS School Portal. Attendance, exam results and parent access in one portal. Next.js, TypeScript, Supabase, Vercel.">
+  <img src="https://hammadfidasial.github.io/assets/projects/kps-portal.webp" width="100%" alt="Original KPS School Portal sign-in screen">
 </a>
 
 [How the KPS results approval workflow works](https://hammadfidasial.github.io/projects/kps-school-portal/)
 
 <a href="https://superior-portal-management.vercel.app/">
   <img src="assets/editorial/project-superior-profile.svg" width="100%" alt="Open the Superior College Portal. Campus portal for students, faculty and administration.">
+  <img src="https://hammadfidasial.github.io/assets/projects/superior-college-portal.webp" width="100%" alt="Original Superior College Portal homepage">
 </a>
 
 <a href="https://counslo-website.vercel.app/">
   <img src="assets/editorial/project-counslo-live.svg" width="100%" alt="Counslo Admissions Platform. Organizes study-abroad applications and consultancy workflows. Admissions, Applications, Workflows.">
+  <img src="https://hammadfidasial.github.io/assets/projects/counslo-admissions.webp" width="100%" alt="Original Counslo admissions homepage">
 </a>
 
 <a href="https://hammadfidasial.github.io/#agentic-ai-project-manager">
   <img src="assets/editorial/project-manager-profile.svg" width="100%" alt="Agentic AI Project Manager. Suggests who should take on a task and when it could be due. AI agents, Task planning, FYP.">
+  <img src="https://hammadfidasial.github.io/assets/projects/agentic-ai-project-manager-logo.webp" width="116" alt="Original Agentic AI Project Manager app logo">
 </a>
 
 <a href="https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/">
@@ -33,6 +38,7 @@
 
 <a href="https://github.com/hammadfidasial/zero-cost-job-automation">
   <img src="assets/editorial/project-zero-cost-job-automation.svg" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
+  <img src="https://hammadfidasial.github.io/assets/projects/zero-cost-job-automation.webp" width="100%" alt="Original Zero-Cost Job Automation workflow preview">
 </a>
 
 [How the drafts-only job application workflow works](https://hammadfidasial.github.io/projects/zero-cost-job-automation/)
@@ -58,10 +64,12 @@
 
 <a href="https://lms.khatoonepakistan.workers.dev/">
   <img src="assets/editorial/project-kps-school-website-card.svg" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
+  <img src="https://hammadfidasial.github.io/assets/projects/khatoon-e-pakistan-school-website.webp" width="100%" alt="Original Khatoon-e-Pakistan school homepage">
 </a>
 
 <a href="https://ai.hammadfidasial.workers.dev/">
   <img src="assets/editorial/project-ai-automation-portfolio-card.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
+  <img src="https://hammadfidasial.github.io/assets/projects/ai-automation-portfolio.webp" width="100%" alt="Original AI Automation Portfolio homepage">
 </a>
 
 </details>
@@ -91,29 +99,15 @@
 <img src="assets/editorial/title-toolkit-profile.svg" width="100%" alt="Toolkit. What I build with.">
 <img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
 
-<img src="assets/editorial/title-experience-profile.svg" width="100%" alt="Education and experience.">
-<img src="assets/editorial/education-and-experience.svg" width="100%" alt="BS Computer Science, University of Southern Punjab, Earlier experience includes e-commerce and data management and study-abroad research.">
+<img src="assets/editorial/title-experience-profile.svg" width="100%" alt="Experience and education">
 
-<details>
-<summary><b>Roles, dates and qualifications</b></summary>
+### Professional experience
 
-
-| Role | Organization | Dates |
-| --- | --- | --- |
-| International Career &amp; Application Support Consultant | Counslo Educating Generations · Part-time | Oct 2026 – Present |
-| Freelance Web &amp; AI Automation Developer | Self-employed | Feb 2026 – Present |
-| Research &amp; Development Intern | Counslo Educating Generations | Aug – Oct 2025 |
-| E-Commerce &amp; Data Manager | Prime Information Technology Group | Jan – Aug 2025 |
+<img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance Web &amp; AI Automation Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application, Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
 
 ### Education
 
-| Qualification | Institution | Period | Result |
-| --- | --- | --- | --- |
-| Bachelor of Science in Computer Science (BSCS) | University of Southern Punjab, Multan | 1 Mar 2022 – 28 Feb 2026 | CGPA 3.25 · 45 courses completed |
-| Intermediate (FSc Pre-Engineering) | Global H.S.S. of Science (For Boys), Mailsi · BISE Multan | 2018–2020 | Marks 577 / 1,100 |
-| Matriculation (Science) | Govt. Public High School Dokota, Mailsi · BISE Multan | 2016–2018 | Marks 933 / 1,100 · Grade A+ |
-
-</details>
+<img src="assets/editorial/education-cards.svg" width="100%" alt="Bachelor of Science in Computer Science, University of Southern Punjab, Multan, Mar 2022 – Feb 2026, CGPA 3.25 · 45 courses completed. Intermediate · FSc Pre-Engineering, Global H.S.S. of Science (For Boys), Mailsi, 2018–2020 · BISE Multan, 577 / 1,100 marks. Matriculation · Science, Govt. Public High School Dokota, Mailsi, 2016–2018 · BISE Multan, 933 / 1,100 marks · Grade A+">
 
 <img src="assets/editorial/title-certifications-profile.svg" width="100%" alt="Certifications and professional credentials.">
 <img src="assets/editorial/certificates.svg" width="100%" alt="One Million Prompters, ten BeyondTahir Academy certificates, six NDA Digital Skills certificates, and Generative AI Studio from Google Cloud via Simplilearn SkillUP.">
