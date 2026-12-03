@@ -1,12 +1,12 @@
 ﻿<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI-Assisted Full-Stack Developer and AI Automation Specialist based in Multan, Pakistan. I build AI agents that run your business workflows.">
 
+<img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
+<img src="assets/editorial/about.svg" width="100%" alt="AI-assisted full-stack developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
+
 <a href="https://hammadfidasial.github.io/">
   <img src="assets/editorial/profile-official-site.svg" width="100%" alt="Official portfolio of Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Sial. Open hammadfidasial.github.io.">
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Actual homepage of Hammad Hussain’s developer portfolio">
 </a>
-
-<img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
-<img src="assets/editorial/about.svg" width="100%" alt="AI-assisted full-stack developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
