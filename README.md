@@ -10,11 +10,9 @@
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
-<a href="https://kps-school-portal.vercel.app/login">
-  <img src="assets/editorial/project-kps-live.svg?v=preview" width="100%" alt="KPS School Portal. Attendance, exam results and parent access in one portal. Next.js, TypeScript, Supabase, Vercel.">
+<a href="https://hammadfidasial.github.io/projects/kps-school-portal/">
+  <img src="assets/editorial/project-kps-live.svg?v=case-study" width="100%" alt="KPS School Portal. Open the case study for attendance, exam results, and parent access.">
 </a>
-
-[How the KPS results approval workflow works](https://hammadfidasial.github.io/projects/kps-school-portal/)
 
 <a href="https://superior-portal-management.vercel.app/">
   <img src="assets/editorial/project-superior-profile.svg?v=preview" width="100%" alt="Open the Superior College Portal. Campus portal for students, faculty and administration.">
