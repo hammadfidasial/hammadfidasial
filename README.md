@@ -32,6 +32,17 @@ I’m Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Si
 
 </details>
 
+## Free, open-source AI skills
+
+| Skill | What you can do with it |
+| --- | --- |
+| [SEO Content Writing Playbook](https://github.com/hammadfidasial/seo-content-writing-playbook#readme) | Turn a search query into a content brief, draft, or on-page audit. |
+| [Claude Web Design Stack](https://github.com/hammadfidasial/claude-web-design-stack-skill#readme) | Build a site with Claude Code and check desktop and mobile layouts with Playwright. |
+| [Desktop App Builder](https://github.com/hammadfidasial/desktop-app-builder-skill#readme) | Build, test, and package an Electron app for Windows, macOS, or Linux. |
+| [Zero-Cost Job Automation Skill](https://github.com/hammadfidasial/zero-cost-job-automation-skill#readme) | Set up a Google Sheets job tracker and prepare Gmail drafts and portal application kits for review. |
+
+[Browse the skill collection on my portfolio](https://hammadfidasial.github.io/#open-source-skills)
+
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
 <a href="https://hammadfidasial.github.io/">
