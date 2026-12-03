@@ -8,7 +8,10 @@
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Actual homepage of Hammad Hussain’s developer portfolio">
 </a>
 
-<img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
+<img src="assets/editorial/overview-projects.svg" width="100%" alt="Projects &amp; client portfolios. 6 Featured projects, 4 Client portfolios, 3 Additional projects.">
+
+<details>
+<summary><strong>View all 13 project cards</strong></summary>
 
 <a href="https://hammadfidasial.github.io/projects/kps-school-portal/">
   <img src="assets/editorial/project-kps-live.svg?v=case-study" width="100%" alt="KPS School Portal. Open the case study for attendance, exam results, and parent access.">
@@ -46,8 +49,7 @@
 
 <img src="assets/editorial/project-ali-safdar-portfolio.svg" width="100%" alt="Ali Safdar Portfolio. A professional website for a mechanical engineering profile. In development.">
 
-<details>
-<summary><b>Other projects</b></summary>
+### Other projects
 
 <a href="https://hammadfidasial.github.io/#instagram-sales-support">
   <img src="assets/editorial/project-instagram-sales-support-card.svg" width="100%" alt="Instagram Sales &amp; Support. An AI assistant for Instagram sales and customer support. Handles voice messages, orders and payment receipts.">
@@ -65,7 +67,10 @@
 
 ## Free, open-source AI skills
 
-<img src="assets/editorial/title-open-source-skills.svg" width="100%" alt="Free, open-source AI skills and install guides">
+<img src="assets/editorial/overview-skills.svg" width="100%" alt="Free, open-source AI skills. SEO Content & audits, Claude Code Web & desktop, Automation Job applications.">
+
+<details>
+<summary><strong>View 4 open-source skill cards</strong></summary>
 
 <a href="https://github.com/hammadfidasial/seo-content-writing-playbook#readme">
   <img src="assets/editorial/project-seo-content-writing-playbook.svg?v=preview" width="100%" alt="SEO Content Writing Playbook. Open repository and installation guide.">
@@ -85,10 +90,21 @@
 
 [Browse all skills on the portfolio](https://hammadfidasial.github.io/#open-source-skills)
 
+</details>
+
 <img src="assets/editorial/title-toolkit-profile.svg" width="100%" alt="Toolkit. What I build with.">
+
+<details>
+<summary><strong>View the technology stack</strong></summary>
+
 <img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
 
-<img src="assets/editorial/title-experience-profile.svg" width="100%" alt="Experience and education">
+</details>
+
+<img src="assets/editorial/overview-education.svg" width="100%" alt="Experience &amp; education. 4 Professional roles, 3 Education records, BSCS University of Southern Punjab.">
+
+<details>
+<summary><strong>View experience and education cards</strong></summary>
 
 ### Professional experience
 
@@ -98,11 +114,14 @@
 
 <img src="assets/editorial/education-cards.svg" width="100%" alt="Bachelor of Science in Computer Science, University of Southern Punjab, Multan, Mar 2022 – Feb 2026, CGPA 3.25 · 45 courses completed. Intermediate · FSc Pre-Engineering, Global H.S.S. of Science (For Boys), Mailsi, 2018–2020 · BISE Multan, 577 / 1,100 marks. Matriculation · Science, Govt. Public High School Dokota, Mailsi, 2016–2018 · BISE Multan, 933 / 1,100 marks · Grade A+">
 
-<img src="assets/editorial/title-certifications-profile.svg" width="100%" alt="Certifications and professional credentials.">
-<img src="assets/editorial/certificates.svg" width="100%" alt="One Million Prompters, ten BeyondTahir Academy certificates, six NDA Digital Skills certificates, and Generative AI Studio from Google Cloud via Simplilearn SkillUP.">
+</details>
+
+<img src="assets/editorial/overview-credentials.svg" width="100%" alt="Certifications &amp; training. 18 Listed certificates and courses, 4 Featured providers, 3 Additional training entries.">
 
 <details>
-<summary><b>View all certificates, credential IDs & verification links</b></summary>
+<summary><strong>View certificates, credential IDs and verification links</strong></summary>
+
+<img src="assets/editorial/certificates.svg" width="100%" alt="One Million Prompters, ten BeyondTahir Academy certificates, six NDA Digital Skills certificates, and Generative AI Studio from Google Cloud via Simplilearn SkillUP.">
 
 ### 🌍 One Million Prompters
 
@@ -159,7 +178,12 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 
 <img src="assets/editorial/title-activity-profile.svg" width="100%" alt="Commit log. A year on GitHub.">
 
+<details>
+<summary><strong>View GitHub contribution activity</strong></summary>
+
 <img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/profile-activity/contribution-card.svg?palette=emerald" width="100%" alt="GitHub activity for Hammad Hussain with an animated contribution snake, total contributions, active days, longest streak and busiest day. Updated daily.">
+
+</details>
 
 <img src="assets/editorial/title-connect-profile.svg" width="100%" alt="Connect. Have a workflow in mind?">
 
