@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 572" width="900" height="572" role="img" aria-labelledby="title">
+<title id="title">Professional experience</title>
+<defs><linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0d171b"/><stop offset="1" stop-color="#13312e"/></linearGradient></defs>
+<g transform="translate(0 0)">
+<rect x="0.5" y="0.5" width="899" height="133" rx="16" fill="url(#panel)" stroke="#315c55"/>
+<path d="M22 25v84" stroke="#6bd8af" stroke-width="2" opacity=".7"/>
+<text x="42" y="30" fill="#6bd8af" font-family="monospace" font-size="18">Feb 2026 – Present</text>
+<text x="42" y="67" fill="#f0fcf6" font-family="Georgia, serif" font-size="34">Freelance Web &amp; AI Automation Developer</text>
+<text x="42" y="96" fill="#c0d9d2" font-family="system-ui, sans-serif" font-size="23">Self-employed</text>
+
+</g>
+<g transform="translate(0 146)">
+<rect x="0.5" y="0.5" width="899" height="133" rx="16" fill="url(#panel)" stroke="#315c55"/>
+<path d="M22 25v84" stroke="#6bd8af" stroke-width="2" opacity=".7"/>
+<text x="42" y="30" fill="#6bd8af" font-family="monospace" font-size="18">Oct 2026 – Present</text>
+<text x="42" y="67" fill="#f0fcf6" font-family="Georgia, serif" font-size="34">International Career &amp; Application</text>
+<text x="42" y="96" fill="#c0d9d2" font-family="system-ui, sans-serif" font-size="23">Support Consultant · Counslo · Part-time</text>
+
+</g>
+<g transform="translate(0 292)">
+<rect x="0.5" y="0.5" width="899" height="133" rx="16" fill="url(#panel)" stroke="#315c55"/>
+<path d="M22 25v84" stroke="#6bd8af" stroke-width="2" opacity=".7"/>
+<text x="42" y="30" fill="#6bd8af" font-family="monospace" font-size="18">Aug – Oct 2025</text>
+<text x="42" y="67" fill="#f0fcf6" font-family="Georgia, serif" font-size="34">Research &amp; Development Intern</text>
+<text x="42" y="96" fill="#c0d9d2" font-family="system-ui, sans-serif" font-size="23">Counslo Educating Generations</text>
+
+</g>
+<g transform="translate(0 438)">
+<rect x="0.5" y="0.5" width="899" height="133" rx="16" fill="url(#panel)" stroke="#315c55"/>
+<path d="M22 25v84" stroke="#6bd8af" stroke-width="2" opacity=".7"/>
+<text x="42" y="30" fill="#6bd8af" font-family="monospace" font-size="18">Jan – Aug 2025</text>
+<text x="42" y="67" fill="#f0fcf6" font-family="Georgia, serif" font-size="34">E-Commerce &amp; Data Manager</text>
+<text x="42" y="96" fill="#c0d9d2" font-family="system-ui, sans-serif" font-size="23">Prime Information Technology Group</text>
+
+</g>
+</svg>
