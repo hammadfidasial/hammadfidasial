@@ -37,22 +37,16 @@
       <path d="M264 319l10-10m-9 0h9v9" fill="none" stroke="#A5EFCD" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
       <text class="mono" x="310" y="318" fill="#ABC6BF" font-size="13" letter-spacing="1">MIT LICENSE</text>
     </g>
-    <g transform="translate(675 53)" class="reveal">
-      <rect width="474" height="260" rx="15" fill="#122227" stroke="#315C55"/>
-      <rect class="trace" x="1.4" y="1.4" width="471.2" height="257.2" rx="14" pathLength="100" fill="none" stroke="url(#rail)" opacity=".75"/>
-      <text class="mono" x="24" y="32" fill="#6BD8AF" font-size="13" letter-spacing="1.5">APPLICATION WORKFLOW</text>
-      <path d="M44 75v126" stroke="#315C55" stroke-width="2"/>
-      <g fill="#A5EFCD"><circle cx="44" cy="79" r="5"/><circle cx="44" cy="141" r="5"/><circle cx="44" cy="202" r="5"/></g>
-      <g class="serif" fill="#F0FCF6" font-size="27">
-        <text x="68" y="86">Add jobs to the tracker</text>
-        <text x="68" y="148">Generate drafts and kits</text>
-        <text x="68" y="209">Review before applying</text>
-      </g>
-      <g class="sans" fill="#ABC6BF" font-size="15">
-        <text x="68" y="108">Track email and portal applications</text>
-        <text x="68" y="170">Prepare tailored application material</text>
-        <text x="68" y="231">Check copy and attachments</text>
-      </g>
+    <g transform="translate(675 53)">
+      <rect width="474" height="260" rx="15" fill="#101D21" stroke="#315C55"/>
+      <circle cx="16" cy="18" r="3" fill="#6BD8AF"/><circle cx="27" cy="18" r="3" fill="#47796C"/><circle cx="38" cy="18" r="3" fill="#315C55"/>
+      <text x="51" y="22" class="mono" font-size="11" fill="#ABC6BF" letter-spacing=".7">SKILL.md · SOURCE PREVIEW</text>
+      <path d="M1 33H473" stroke="#315C55"/>
+      <text x="20" y="73" class="mono" font-size="14" fill="#A5EFCD"># Zero-Cost Job Application Automation</text>
+      <text x="20" y="108" class="mono" font-size="14" fill="#D1E6DE">## When to Use</text>
+      <text x="20" y="143" class="mono" font-size="14" fill="#D1E6DE">## Step 0: Mandatory Pre-Flight Prerequisites (Al…</text>
+      <text x="20" y="178" class="mono" font-size="14" fill="#D1E6DE">### What the User Must Prepare Manually</text>
+      <text x="20" y="213" class="mono" font-size="14" fill="#D1E6DE">### What `Code.gs` and This Skill Create Automati…</text>
     </g>
     <rect x=".6" y=".6" width="1198.8" height="363.8" rx="18.4" fill="none" stroke="#315C55"/>
   </g>
