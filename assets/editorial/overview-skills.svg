@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title description">
-  <title id="title">Free, open-source AI skills</title>
-  <desc id="description">Reusable workflows with installation guides and sample prompts. SEO Content &amp; audits. Claude Code Web &amp; desktop. Automation Job applications. 4 public skills · MIT licensed</desc>
+  <title id="title">Open-Source Agent Skills</title>
+  <desc id="description">Four reusable agent skills I built, with installation guides and sample prompts. SEO Content &amp; audits. Claude Code Web &amp; desktop. Automation Job applications. 4 public skills · MIT licensed</desc>
   <defs>
     <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0D171B"/><stop offset="1" stop-color="#153630"/></linearGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6BD8AF" stroke-opacity=".10"/></pattern>
@@ -10,8 +10,8 @@
     <rect width="1200" height="278" fill="url(#panel)"/>
     <rect x="790" width="410" height="278" fill="url(#grid)"/>
     <text x="40" y="38" fill="#6BD8AF" font-family="monospace" font-size="15" letter-spacing="2">OPEN SOURCE</text>
-    <text x="38" y="91" fill="#F0FCF6" font-family="Georgia, serif" font-size="51">Free, open-source AI skills</text>
-    <text x="40" y="127" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="21">Reusable workflows with installation guides and sample prompts.</text>
+    <text x="38" y="91" fill="#F0FCF6" font-family="Georgia, serif" font-size="51">Open-Source Agent Skills</text>
+    <text x="40" y="127" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="21">Four reusable agent skills I built, with installation guides and sample prompts.</text>
     <g transform="translate(40 149)">
       <rect width="354" height="75" rx="13" fill="#112227" stroke="#315C55"/>
       <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">SEO</text>
