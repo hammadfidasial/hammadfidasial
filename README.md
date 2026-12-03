@@ -1,6 +1,14 @@
-﻿<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI-Assisted Full-Stack Developer and AI Automation Specialist based in Multan, Pakistan. I build AI agents that run your business workflows.">
+<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI-Assisted Full-Stack Developer and AI Automation Specialist based in Multan, Pakistan. I build AI agents that run your business workflows.">
+
+<p align="center">
+  <a href="https://hammadfidasial.github.io/"><img src="https://img.shields.io/badge/Portfolio-175746?style=for-the-badge&amp;labelColor=112023" alt="View Hammad Hussain’s portfolio"></a>
+  <a href="https://www.linkedin.com/in/maharhammadhussainsial"><img src="https://img.shields.io/badge/LinkedIn-175746?style=for-the-badge&amp;labelColor=112023" alt="Hammad Hussain on LinkedIn"></a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=hammadfida1@gmail.com"><img src="https://img.shields.io/badge/Email-175746?style=for-the-badge&amp;labelColor=112023&amp;logo=gmail&amp;logoColor=E7FFF3" alt="Email Hammad Hussain"></a>
+  <a href="https://wa.me/923185457325?text=Hello%20Hammad%2C%20I%20would%20like%20to%20talk%20about%20automating%20my%20workflow."><img src="https://img.shields.io/badge/WhatsApp-175746?style=for-the-badge&amp;labelColor=112023&amp;logo=whatsapp&amp;logoColor=E7FFF3" alt="WhatsApp"></a>
+</p>
 
 <img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
+
 <img src="assets/editorial/about.svg" width="100%" alt="AI-assisted full-stack developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
 
 <a href="https://hammadfidasial.github.io/">
@@ -9,9 +17,6 @@
 </a>
 
 <img src="assets/editorial/overview-projects.svg?v=professional" width="100%" alt="Projects. 13 total, including 4 client portfolios.">
-
-<details>
-<summary><strong>View all 13 projects</strong></summary>
 
 ### Featured projects
 
@@ -30,6 +35,11 @@
 <a href="https://hammadfidasial.github.io/#agentic-ai-project-manager">
   <img src="assets/editorial/project-manager-profile.svg?v=preview" width="100%" alt="Agentic AI Project Manager. Suggests who should take on a task and when it could be due. AI agents, Task planning, FYP.">
 </a>
+
+<details>
+<summary><strong>View 5 more projects and 4 client portfolios</strong></summary>
+
+### More featured projects
 
 <a href="https://hammadfidasial.github.io/projects/whatsapp-personal-assistant/">
   <img src="assets/editorial/project-whatsapp-profile.svg" width="100%" alt="WhatsApp Personal Assistant. Handles email, contacts and calendar requests from chat. WhatsApp, Meta API, n8n, Google Workspace.">
@@ -53,7 +63,6 @@
   <img src="assets/editorial/project-ai-automation-portfolio-card-preview.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
 
-
 ### Client portfolios
 
 <a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
@@ -68,20 +77,7 @@
 
 </details>
 
-<img src="assets/editorial/section-technical-skills.svg" width="100%" alt="Technical Skills">
-
-Languages, frameworks, and tools I use to build applications and automations.
-
-<details>
-<summary><strong>View my technical skills</strong></summary>
-
-<img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
-
-</details>
-
 <a name="free-open-source-ai-skills"></a>
-
-## Open-Source Agent Skills
 
 <img src="assets/editorial/overview-skills.svg?v=authored" width="100%" alt="Open-Source Agent Skills I built for SEO, web design, desktop app development, and job application automation.">
 
@@ -108,12 +104,27 @@ Languages, frameworks, and tools I use to build applications and automations.
 
 </details>
 
+<img src="assets/editorial/section-technical-skills.svg" width="100%" alt="Technical Skills">
+
+**Core stack:** Python · Next.js · TypeScript · n8n · RAG · PostgreSQL · Docker
+
+<img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
+
 <img src="assets/editorial/section-experience.svg?v=card" width="100%" alt="Experience. Freelance full-stack development, AI automation, and international career support. AI-assisted development, Career &amp; application support, Earlier experience.">
 
-<details>
+<details open>
 <summary><strong>View 4 professional roles</strong></summary>
 
-<img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance AI-Assisted Full-Stack Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application, Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
+<img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance AI-Assisted Full-Stack Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
+
+</details>
+
+<img src="assets/editorial/section-github-activity.svg?v=card" width="100%" alt="GitHub Activity. A year of contributions, including active days and streaks, in one activity chart. Contribution calendar, Activity breakdown, Contribution streak.">
+
+<details>
+<summary><strong>View GitHub contribution activity</strong></summary>
+
+<img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/profile-activity/contribution-card.svg?palette=emerald" width="100%" alt="GitHub activity for Hammad Hussain with an animated contribution snake, total contributions, active days, longest streak and busiest day. Updated daily.">
 
 </details>
 
@@ -136,12 +147,13 @@ Languages, frameworks, and tools I use to build applications and automations.
 ### 🌍 One Million Prompters
 
 **Certificate of completion** · Dubai Future Foundation & Dubai Centre for Artificial Intelligence  
-Training in prompt engineering for AI systems.  
-**Credential ID / verification link:** Not printed on the supplied certificate.
+Training in prompt engineering for AI systems.
+
+*Credential ID and verification link were not printed on the supplied certificate.*
 
 ### 🧠 BeyondTahir Academy · 10 Certificates
 
-Issued **22 October 2026**. Document types are shown as printed on the certificates. Verification links were decoded directly from their QR codes; current verification results have not been independently confirmed.
+Issued **22 October 2026**.
 
 | Programme | Certificate type | Credential ID | Verification |
 | :--- | :--- | :--- | :--- |
@@ -156,6 +168,8 @@ Issued **22 October 2026**. Document types are shown as printed on the certifica
 | AI for Doctors & Researchers | Appreciation | BTA-2026-5EC1E7 | [Verify](https://academy.beyondtahir.com/verify/BTA-2026-5EC1E7) |
 | Applied AI in Law | Appreciation | BTA-2026-70F1D3 | [Verify](https://academy.beyondtahir.com/verify/BTA-2026-70F1D3) |
 
+*Document types are shown as printed on the certificates. Verification links were decoded directly from their QR codes. Current verification results have not been independently confirmed.*
+
 ### 🎨 NDA Digital Skills · 6 Certificates
 
 Six **1.5-month courses**, with certificates of completion issued **6 June 2026**.
@@ -169,12 +183,11 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 | Spoken English | 38966 |
 | Video Editing & AI | 10469 |
 
-**Verification:** Open the [official NDA portal](https://portal.nda.com.pk/), choose **Certificate Verification**, and enter the credential ID. These IDs are transcribed from my digital certificates; online acceptance has not been confirmed.
+*To verify a certificate, open the [official NDA portal](https://portal.nda.com.pk/), choose **Certificate Verification**, and enter the credential ID. These IDs are transcribed from my digital certificates. Online acceptance has not been confirmed.*
 
 ### ☁️ Additional Training
 
-**Introduction to Generative AI Studio** · Google Cloud course via Simplilearn SkillUP · 2026  
-*Listed in my resume. Credential ID and verification link were not available in the reviewed materials.*
+**Introduction to Generative AI Studio** · Google Cloud course via Simplilearn SkillUP · 2026
 
 | Additional training | Provider | Date or status |
 | --- | --- | --- |
@@ -182,16 +195,9 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 | Cisco Certified Network Associate (CCNA) | Corvit Systems, Islamabad | 2021 |
 | Microsoft Certified Systems Engineer (MCSE) | Corvit Systems, Islamabad | 2021 |
 
+*Introduction to Generative AI Studio is listed in my resume. A credential ID and verification link were not available in the reviewed materials.*
+
 [Browse the 21 credentials and courses on my portfolio](https://hammadfidasial.github.io/#certifications).
-
-</details>
-
-<img src="assets/editorial/section-github-activity.svg?v=card" width="100%" alt="GitHub Activity. A year of contributions, including active days and streaks, in one activity chart. Contribution calendar, Activity breakdown, Contribution streak.">
-
-<details>
-<summary><strong>View GitHub contribution activity</strong></summary>
-
-<img src="https://raw.githubusercontent.com/hammadfidasial/hammadfidasial/profile-activity/contribution-card.svg?palette=emerald" width="100%" alt="GitHub activity for Hammad Hussain with an animated contribution snake, total contributions, active days, longest streak and busiest day. Updated daily.">
 
 </details>
 
