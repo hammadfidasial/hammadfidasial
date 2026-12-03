@@ -30,11 +30,9 @@
   <img src="assets/editorial/project-whatsapp-profile.svg" width="100%" alt="WhatsApp Personal Assistant. Handles email, contacts and calendar requests from chat. WhatsApp, Meta API, n8n, Google Workspace.">
 </a>
 
-<a href="https://github.com/hammadfidasial/zero-cost-job-automation">
-  <img src="assets/editorial/project-zero-cost-job-automation-preview.svg" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
+<a href="https://hammadfidasial.github.io/projects/zero-cost-job-automation/">
+  <img src="assets/editorial/project-zero-cost-job-automation-preview.svg?v=case-study" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety. Open the case study.">
 </a>
-
-[How the drafts-only job application workflow works](https://hammadfidasial.github.io/projects/zero-cost-job-automation/)
 
 <img src="assets/editorial/title-client-portfolios.svg" width="100%" alt="Client portfolios. Professional websites for healthcare and engineering.">
 
