@@ -8,10 +8,10 @@
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Actual homepage of Hammad Hussain’s developer portfolio">
 </a>
 
-<img src="assets/editorial/overview-projects.svg?v=sections" width="100%" alt="Selected projects. 4 web portals and sites, 4 AI and automation projects, 1 demo portfolio.">
+<img src="assets/editorial/overview-projects.svg?v=professional" width="100%" alt="Projects. 13 total, including 4 client portfolios.">
 
 <details>
-<summary><strong>Explore 9 projects</strong></summary>
+<summary><strong>View all 13 projects</strong></summary>
 
 ### Featured projects
 
@@ -39,7 +39,7 @@
   <img src="assets/editorial/project-zero-cost-job-automation-preview.svg?v=case-study" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety. Open the case study.">
 </a>
 
-### More projects
+### Additional projects
 
 <a href="https://hammadfidasial.github.io/#instagram-sales-support">
   <img src="assets/editorial/project-instagram-sales-support-card.svg" width="100%" alt="Instagram Sales &amp; Support. An AI assistant for Instagram sales and customer support. Handles voice messages, orders and payment receipts.">
@@ -53,12 +53,8 @@
   <img src="assets/editorial/project-ai-automation-portfolio-card-preview.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
 
-</details>
 
-<img src="assets/editorial/title-client-portfolios.svg" width="100%" alt="Client portfolios. Professional websites for healthcare and engineering.">
-
-<details>
-<summary><strong>Explore 4 client portfolios</strong></summary>
+### Client portfolios
 
 <a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
   <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Professional portfolio for a physiotherapist, covering clinical practice, education and research.">
@@ -72,7 +68,7 @@
 
 </details>
 
-<img src="assets/editorial/title-toolkit-profile.svg" width="100%" alt="Toolkit. What I build with.">
+<img src="assets/editorial/section-technical-skills.svg" width="100%" alt="Technical Skills">
 
 <details>
 <summary><strong>View the technology stack</strong></summary>
@@ -108,22 +104,25 @@
 
 </details>
 
-<img src="assets/editorial/overview-education.svg" width="100%" alt="Experience &amp; education. 4 Professional roles, 3 Education records, BSCS University of Southern Punjab.">
+<img src="assets/editorial/section-experience.svg" width="100%" alt="Experience">
 
 <details>
-<summary><strong>View experience and education cards</strong></summary>
-
-### Professional experience
+<summary><strong>View 4 professional roles</strong></summary>
 
 <img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance AI-Assisted Full-Stack Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application, Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
 
-### Education
+</details>
+
+<img src="assets/editorial/section-education.svg" width="100%" alt="Education">
+
+<details>
+<summary><strong>View 3 qualifications</strong></summary>
 
 <img src="assets/editorial/education-cards.svg" width="100%" alt="Bachelor of Science in Computer Science, University of Southern Punjab, Multan, Mar 2022 – Feb 2026, CGPA 3.25 · 45 courses completed. Intermediate · FSc Pre-Engineering, Global H.S.S. of Science (For Boys), Mailsi, 2018–2020 · BISE Multan, 577 / 1,100 marks. Matriculation · Science, Govt. Public High School Dokota, Mailsi, 2016–2018 · BISE Multan, 933 / 1,100 marks · Grade A+">
 
 </details>
 
-<img src="assets/editorial/overview-credentials.svg" width="100%" alt="Certifications &amp; training. 18 Listed certificates and courses, 4 Featured providers, 3 Additional training entries.">
+<img src="assets/editorial/section-certifications.svg" width="100%" alt="Certifications">
 
 <details>
 <summary><strong>View certificates, credential IDs and verification links</strong></summary>
@@ -183,7 +182,7 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 
 </details>
 
-<img src="assets/editorial/title-activity-profile.svg" width="100%" alt="Commit log. A year on GitHub.">
+<img src="assets/editorial/section-github-activity.svg" width="100%" alt="GitHub Activity">
 
 <details>
 <summary><strong>View GitHub contribution activity</strong></summary>
@@ -192,7 +191,7 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 
 </details>
 
-<img src="assets/editorial/title-connect-profile.svg" width="100%" alt="Connect. Have a workflow in mind?">
+<img src="assets/editorial/section-contact.svg" width="100%" alt="Contact">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maharhammadhussainsial"><img src="https://img.shields.io/badge/LinkedIn-175746?style=for-the-badge&amp;labelColor=112023" alt="Hammad Hussain on LinkedIn"></a>
