@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="278" viewBox="0 0 1200 278" role="img" aria-labelledby="title description">
-  <title id="title">Selected projects</title>
-  <desc id="description">Public-facing portals, AI assistants, workflow automation, and demos. 4 Web portals and sites. 4 AI and automation projects. 1 Demo portfolio. Next.js · TypeScript · Supabase · Flutter · n8n · Apps Script · Gemini</desc>
+  <title id="title">Projects</title>
+  <desc id="description">Web applications, AI automation, and client portfolio websites. 13 projects. 9 featured and additional projects. 4 client portfolios. Next.js · TypeScript · Supabase · Flutter · n8n · Apps Script · Gemini</desc>
   <defs>
     <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#0D171B"/><stop offset="1" stop-color="#153630"/></linearGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#6BD8AF" stroke-opacity=".10"/></pattern>
@@ -9,23 +9,23 @@
   <g clip-path="url(#frame)">
     <rect width="1200" height="278" fill="url(#panel)"/>
     <rect x="790" width="410" height="278" fill="url(#grid)"/>
-    <text x="40" y="38" fill="#6BD8AF" font-family="monospace" font-size="15" letter-spacing="2">SELECTED WORK</text>
-    <text x="38" y="91" fill="#F0FCF6" font-family="Georgia, serif" font-size="51">Selected projects</text>
-    <text x="40" y="127" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="21">Public-facing portals, AI assistants, workflow automation, and demos.</text>
+    <text x="40" y="38" fill="#6BD8AF" font-family="monospace" font-size="15" letter-spacing="2">PORTFOLIO</text>
+    <text x="38" y="91" fill="#F0FCF6" font-family="Georgia, serif" font-size="51">Projects</text>
+    <text x="40" y="127" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="21">Web applications, AI automation, and client portfolio websites.</text>
     <g transform="translate(40 149)">
       <rect width="354" height="75" rx="13" fill="#112227" stroke="#315C55"/>
-      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">4</text>
-      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">Web portals and sites</text>
+      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">13</text>
+      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">Total projects</text>
     </g>
     <g transform="translate(422 149)">
       <rect width="354" height="75" rx="13" fill="#112227" stroke="#315C55"/>
-      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">4</text>
-      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">AI and automation projects</text>
+      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">9</text>
+      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">Featured and additional projects</text>
     </g>
     <g transform="translate(804 149)">
       <rect width="354" height="75" rx="13" fill="#112227" stroke="#315C55"/>
-      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">1</text>
-      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">Demo portfolio</text>
+      <text x="16" y="33" fill="#A5EFCD" font-family="Georgia, serif" font-size="27">4</text>
+      <text x="16" y="57" fill="#C0D9D2" font-family="system-ui, sans-serif" font-size="17">Client portfolios</text>
     </g>
     <text x="40" y="255" fill="#A5EFCD" font-family="monospace" font-size="15">Next.js · TypeScript · Supabase · Flutter · n8n · Apps Script · Gemini</text>
     <rect x=".5" y=".5" width="1199" height="277" rx="18.5" fill="none" stroke="#315C55"/>
