@@ -1,4 +1,4 @@
-﻿<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI Automation and Full-Stack Developer based in Multan, Pakistan. I build AI agents that run your business workflows.">
+﻿<img src="assets/editorial/profile-banner.svg" width="100%" alt="Hammad Hussain, AI-Assisted Full-Stack Developer and AI Automation Specialist based in Multan, Pakistan. I build AI agents that run your business workflows.">
 
 <a href="https://hammadfidasial.github.io/">
   <img src="assets/editorial/profile-official-site.svg" width="100%" alt="Official portfolio of Hammad Hussain, also known as Mahar Hammad Hussain Sial and Hammad Fida Sial. Open hammadfidasial.github.io.">
@@ -6,7 +6,7 @@
 </a>
 
 <img src="assets/editorial/title-about-profile.svg" width="100%" alt="About. Hello, I’m Hammad.">
-<img src="assets/editorial/about.svg" width="100%" alt="Full-stack web developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
+<img src="assets/editorial/about.svg" width="100%" alt="AI-assisted full-stack developer and AI automation specialist from Multan, Pakistan. Building custom web portals, AI agents, and automated workflows that eliminate repetitive manual tasks.">
 
 <img src="assets/editorial/title-work.svg" width="100%" alt="Selected Work. Applications and portfolio websites.">
 
@@ -96,7 +96,7 @@
 
 ### Professional experience
 
-<img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance Web &amp; AI Automation Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application, Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
+<img src="assets/editorial/experience-cards.svg" width="100%" alt="Freelance AI-Assisted Full-Stack Developer, Self-employed, Feb 2026 – Present. International Career &amp; Application, Support Consultant · Counslo · Part-time, Oct 2026 – Present. Research &amp; Development Intern, Counslo Educating Generations, Aug – Oct 2025. E-Commerce &amp; Data Manager, Prime Information Technology Group, Jan – Aug 2025">
 
 ### Education
 
