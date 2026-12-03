@@ -108,7 +108,7 @@ Languages, frameworks, and tools I use to build applications and automations.
 
 </details>
 
-<img src="assets/editorial/section-experience.svg" width="100%" alt="Experience">
+<img src="assets/editorial/section-experience.svg?v=card" width="100%" alt="Experience. Freelance full-stack development, AI automation, and international career support. AI-assisted development, Career &amp; application support, Earlier experience.">
 
 <details>
 <summary><strong>View 4 professional roles</strong></summary>
@@ -117,7 +117,7 @@ Languages, frameworks, and tools I use to build applications and automations.
 
 </details>
 
-<img src="assets/editorial/section-education.svg" width="100%" alt="Education">
+<img src="assets/editorial/section-education.svg?v=card" width="100%" alt="Education. Computer science degree and academic record. BS Computer Science, FSc Pre-Engineering, Matriculation.">
 
 <details>
 <summary><strong>View 3 qualifications</strong></summary>
@@ -126,7 +126,7 @@ Languages, frameworks, and tools I use to build applications and automations.
 
 </details>
 
-<img src="assets/editorial/section-certifications.svg" width="100%" alt="Certifications">
+<img src="assets/editorial/section-certifications.svg?v=card" width="100%" alt="Certifications. Credentials in AI, prompt engineering, and digital skills, with verification details. One Million Prompters, BeyondTahir Academy, NDA Digital Skills.">
 
 <details>
 <summary><strong>View certificates, credential IDs and verification links</strong></summary>
@@ -186,7 +186,7 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 
 </details>
 
-<img src="assets/editorial/section-github-activity.svg" width="100%" alt="GitHub Activity">
+<img src="assets/editorial/section-github-activity.svg?v=card" width="100%" alt="GitHub Activity. A year of contributions, including active days and streaks, in one activity chart. Contribution calendar, Activity breakdown, Contribution streak.">
 
 <details>
 <summary><strong>View GitHub contribution activity</strong></summary>
@@ -195,7 +195,7 @@ Six **1.5-month courses**, with certificates of completion issued **6 June 2026*
 
 </details>
 
-<img src="assets/editorial/section-contact.svg" width="100%" alt="Contact">
+<img src="assets/editorial/section-contact.svg?v=card" width="100%" alt="Contact. Get in touch about web applications, AI agents, and workflow automation projects. Email, WhatsApp, LinkedIn.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/maharhammadhussainsial"><img src="https://img.shields.io/badge/LinkedIn-175746?style=for-the-badge&amp;labelColor=112023" alt="Hammad Hussain on LinkedIn"></a>
