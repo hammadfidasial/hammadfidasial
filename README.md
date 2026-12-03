@@ -33,7 +33,7 @@
 </a>
 
 <a href="https://github.com/hammadfidasial/zero-cost-job-automation">
-  <img src="assets/editorial/project-zero-cost-job-automation.svg?v=preview" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
+  <img src="assets/editorial/project-zero-cost-job-automation.svg?v=preview2" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety.">
 </a>
 
 [How the drafts-only job application workflow works](https://hammadfidasial.github.io/projects/zero-cost-job-automation/)
@@ -58,11 +58,11 @@
 </a>
 
 <a href="https://lms.khatoonepakistan.workers.dev/">
-  <img src="assets/editorial/project-kps-school-website-card.svg?v=preview" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
+  <img src="assets/editorial/project-kps-school-website-card.svg?v=preview2" width="100%" alt="Khatoon-e-Pakistan School Website. The public website for a government girls’ school in Karachi. School information, announcements and campus life for families.">
 </a>
 
 <a href="https://ai.hammadfidasial.workers.dev/">
-  <img src="assets/editorial/project-ai-automation-portfolio-card.svg?v=preview" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
+  <img src="assets/editorial/project-ai-automation-portfolio-card.svg?v=preview2" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
 
 </details>
