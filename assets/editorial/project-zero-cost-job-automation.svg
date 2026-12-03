@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="365" viewBox="0 0 1200 365" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="365" viewBox="0 0 1200 365" role="img" aria-labelledby="title desc">
   <title id="title">Zero-Cost Job Automation</title>
   <desc id="desc">Automates $0/month job applications with drafts-only safety using Apps Script, Sheets, Gemini and Simplify Copilot.</desc>
   <defs>
