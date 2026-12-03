@@ -70,19 +70,23 @@
 
 <img src="assets/editorial/section-technical-skills.svg" width="100%" alt="Technical Skills">
 
+Languages, frameworks, and tools I use to build applications and automations.
+
 <details>
-<summary><strong>View the technology stack</strong></summary>
+<summary><strong>View my technical skills</strong></summary>
 
 <img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
 
 </details>
 
-## Free, open-source AI skills
+<a name="free-open-source-ai-skills"></a>
 
-<img src="assets/editorial/overview-skills.svg" width="100%" alt="Free, open-source AI skills. SEO Content & audits, Claude Code Web & desktop, Automation Job applications.">
+## Open-Source Agent Skills
+
+<img src="assets/editorial/overview-skills.svg?v=authored" width="100%" alt="Open-Source Agent Skills I built for SEO, web design, desktop app development, and job application automation.">
 
 <details>
-<summary><strong>View 4 open-source skill cards</strong></summary>
+<summary><strong>View the 4 skills I built</strong></summary>
 
 <a href="https://github.com/hammadfidasial/seo-content-writing-playbook#readme">
   <img src="assets/editorial/project-seo-content-writing-playbook.svg?v=preview" width="100%" alt="SEO Content Writing Playbook. Open repository and installation guide.">
@@ -100,7 +104,7 @@
   <img src="assets/editorial/project-zero-cost-job-automation-skill.svg?v=preview" width="100%" alt="Zero-Cost Job Automation Skill. Open repository and installation guide.">
 </a>
 
-[Browse all skills on the portfolio](https://hammadfidasial.github.io/#open-source-skills)
+[Browse my published agent skills on the portfolio](https://hammadfidasial.github.io/#open-source-skills)
 
 </details>
 
