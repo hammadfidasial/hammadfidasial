@@ -8,10 +8,12 @@
   <img src="assets/portfolio-homepage.webp" width="100%" alt="Actual homepage of Hammad Hussain’s developer portfolio">
 </a>
 
-<img src="assets/editorial/overview-projects.svg" width="100%" alt="Projects &amp; client portfolios. 6 Featured projects, 4 Client portfolios, 3 Additional projects.">
+<img src="assets/editorial/overview-projects.svg?v=sections" width="100%" alt="Selected projects. 4 web portals and sites, 4 AI and automation projects, 1 demo portfolio.">
 
 <details>
-<summary><strong>View all 13 project cards</strong></summary>
+<summary><strong>Explore 9 projects</strong></summary>
+
+### Featured projects
 
 <a href="https://hammadfidasial.github.io/projects/kps-school-portal/">
   <img src="assets/editorial/project-kps-live.svg?v=case-study" width="100%" alt="KPS School Portal. Open the case study for attendance, exam results, and parent access.">
@@ -37,19 +39,7 @@
   <img src="assets/editorial/project-zero-cost-job-automation-preview.svg?v=case-study" width="100%" alt="Zero-Cost Job Automation. $0/month job application automation using Google Sheets, Apps Script, free Gemini API and Simplify Copilot with drafts-only safety. Open the case study.">
 </a>
 
-<img src="assets/editorial/title-client-portfolios.svg" width="100%" alt="Client portfolios. Professional websites for healthcare and engineering.">
-
-<a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
-  <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Professional portfolio for a physiotherapist, covering clinical practice, education and research.">
-</a>
-
-<img src="assets/editorial/project-haseeb-arshad-portfolio.svg" width="100%" alt="Dr. Haseeb Arshad Portfolio. A professional website for a medical profile. In development.">
-
-<img src="assets/editorial/project-samraiz-ramzan-portfolio.svg" width="100%" alt="Dr. Samraiz Ramzan Portfolio. A professional website for a physician profile. In development.">
-
-<img src="assets/editorial/project-ali-safdar-portfolio.svg" width="100%" alt="Ali Safdar Portfolio. A professional website for a mechanical engineering profile. In development.">
-
-### Other projects
+### More projects
 
 <a href="https://hammadfidasial.github.io/#instagram-sales-support">
   <img src="assets/editorial/project-instagram-sales-support-card.svg" width="100%" alt="Instagram Sales &amp; Support. An AI assistant for Instagram sales and customer support. Handles voice messages, orders and payment receipts.">
@@ -62,6 +52,32 @@
 <a href="https://ai.hammadfidasial.workers.dev/">
   <img src="assets/editorial/project-ai-automation-portfolio-card-preview.svg" width="100%" alt="AI Automation Portfolio. A showcase of automation services, projects and prototypes. Explore AI agents, integrations and interactive demos.">
 </a>
+
+</details>
+
+<img src="assets/editorial/title-client-portfolios.svg" width="100%" alt="Client portfolios. Professional websites for healthcare and engineering.">
+
+<details>
+<summary><strong>Explore 4 client portfolios</strong></summary>
+
+<a href="https://hammadfidasial.github.io/#ansha-khadim-portfolio">
+  <img src="assets/editorial/project-ansha-khadim-portfolio.svg" width="100%" alt="Dr. Ansha Khadim Portfolio. Professional portfolio for a physiotherapist, covering clinical practice, education and research.">
+</a>
+
+<img src="assets/editorial/project-haseeb-arshad-portfolio.svg" width="100%" alt="Dr. Haseeb Arshad Portfolio. A professional website for a medical profile. In development.">
+
+<img src="assets/editorial/project-samraiz-ramzan-portfolio.svg" width="100%" alt="Dr. Samraiz Ramzan Portfolio. A professional website for a physician profile. In development.">
+
+<img src="assets/editorial/project-ali-safdar-portfolio.svg" width="100%" alt="Ali Safdar Portfolio. A professional website for a mechanical engineering profile. In development.">
+
+</details>
+
+<img src="assets/editorial/title-toolkit-profile.svg" width="100%" alt="Toolkit. What I build with.">
+
+<details>
+<summary><strong>View the technology stack</strong></summary>
+
+<img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
 
 </details>
 
@@ -89,15 +105,6 @@
 </a>
 
 [Browse all skills on the portfolio](https://hammadfidasial.github.io/#open-source-skills)
-
-</details>
-
-<img src="assets/editorial/title-toolkit-profile.svg" width="100%" alt="Toolkit. What I build with.">
-
-<details>
-<summary><strong>View the technology stack</strong></summary>
-
-<img src="assets/editorial/toolkit.svg" width="100%" alt="Toolkit covering Python, Google GenAI, Groq SDK, RAG, n8n, Next.js, React, TypeScript, Tailwind CSS, Node.js, PostgreSQL, Supabase, Prisma, Cloudflare D1, Docker, Vercel, Meta Graph APIs, and AI-assisted development.">
 
 </details>
 
