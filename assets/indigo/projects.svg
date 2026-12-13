@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="106" viewBox="0 0 1200 106" role="img" aria-labelledby="name">
+<title id="name">Live projects</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101124"/><stop offset="1" stop-color="#1B1B3A"/></linearGradient></defs>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif}
+.serif,.italic{font-family:Georgia,"Times New Roman",serif}
+.italic{font-style:italic}.mono{font-family:Consolas,"Liberation Mono",monospace;letter-spacing:1.2px}
+@media (prefers-reduced-motion:no-preference){.spin{animation:turn 26s linear infinite}.reveal{animation:enter .65s ease-out}}
+@keyframes turn{to{transform:rotate(360deg)}}@keyframes enter{from{opacity:.45;transform:translateY(5px)}}
+</style>
+<rect x="1" y="1" width="1198" height="104" rx="20" fill="url(#bg)" stroke="#3D3F64" stroke-width="2"/>
+<text x="40" y="65" font-size="22" class="mono" fill="#FFD29C" >01</text><path d="M96 29v48" stroke="#44466A" stroke-width="2"/><text x="130" y="70" font-size="51" class="italic" fill="#FAF9FF" >Live projects</text><text x="1155" y="62" font-size="21" class="mono" fill="#BDBAFF" text-anchor="end">OPEN ANY PREVIEW</text>
+</svg>

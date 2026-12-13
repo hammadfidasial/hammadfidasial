@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226" height="84" viewBox="0 0 226 84" role="img" aria-labelledby="name">
+<title id="name">Instagram</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101124"/><stop offset="1" stop-color="#1B1B3A"/></linearGradient></defs>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif}
+.serif,.italic{font-family:Georgia,"Times New Roman",serif}
+.italic{font-style:italic}.mono{font-family:Consolas,"Liberation Mono",monospace;letter-spacing:1.2px}
+@media (prefers-reduced-motion:no-preference){.spin{animation:turn 26s linear infinite}.reveal{animation:enter .65s ease-out}}
+@keyframes turn{to{transform:rotate(360deg)}}@keyframes enter{from{opacity:.45;transform:translateY(5px)}}
+</style>
+<rect x="1" y="1" width="224" height="82" rx="20" fill="url(#bg)" stroke="#3D3F64" stroke-width="2"/>
+<text x="19" y="52" font-size="29" class="" fill="#FAF9FF" >Instagram</text><g transform="translate(193 42) scale(0.75)" fill="none" stroke="#FFD29C" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 10 10-10M-8-10h18V8"/></g>
+</svg>

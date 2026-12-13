@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-labelledby="name">
+<title id="name">Get in touch about a project.</title>
+<defs><linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101124"/><stop offset="1" stop-color="#1B1B3A"/></linearGradient></defs>
+<style>
+text{font-family:Arial,"Liberation Sans",sans-serif}
+.serif,.italic{font-family:Georgia,"Times New Roman",serif}
+.italic{font-style:italic}.mono{font-family:Consolas,"Liberation Mono",monospace;letter-spacing:1.2px}
+@media (prefers-reduced-motion:no-preference){.spin{animation:turn 26s linear infinite}.reveal{animation:enter .65s ease-out}}
+@keyframes turn{to{transform:rotate(360deg)}}@keyframes enter{from{opacity:.45;transform:translateY(5px)}}
+</style>
+<rect x="1" y="1" width="1198" height="128" rx="20" fill="url(#bg)" stroke="#3D3F64" stroke-width="2"/>
+<g transform="translate(59 65) scale(1.1)" stroke="#FFD29C" stroke-width="3"><path class="spin" d="M-19 0h38M0-19v38M-13.4-13.4l26.8 26.8M-13.4 13.4l26.8-26.8"/></g><text x="116" y="83" font-size="53" class="italic" fill="#FAF9FF" >Have a project in mind?</text><text x="1101" y="76" font-size="28" class="" fill="#BDBAFF" text-anchor="end">Get in touch</text><g transform="translate(1144 66) scale(1)" fill="none" stroke="#BDBAFF" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"><path d="M-10 10 10-10M-8-10h18V8"/></g>
+</svg>
